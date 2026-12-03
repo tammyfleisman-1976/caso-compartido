@@ -1,0 +1,40 @@
+# Microsoft Teams
+
+mode: existing · commercial
+
+Herramienta de comunicación y colaboración de Microsoft 365: chat, reuniones, llamadas y archivos, integrada con Word, Excel, PowerPoint y Outlook. En el mercado desde 2017, en producción, con cientos de millones de usuarios activos mensuales. Se vende por licencia de usuario dentro de los planes de Microsoft 365 (Business Basic → Standard → Premium → Max).
+
+## Para quién
+
+- **Quien compra:** el área de IT de organizaciones que usan Microsoft 365. Contrata y despliega la herramienta; los empleados la reciben instalada.
+- **Quien conduce:** Team Leads y mandos medios — la mayoría de quienes convocan y conducen reuniones.
+- **Quien participa:** el resto de los empleados.
+- **Dónde está el negocio:** las cuentas de más de 1.000 licencias son el 5% de las cuentas pero concentran el 58% de las licencias.
+
+## Lo que sabemos
+
+Fuente de todos los datos: brief del caso AFPM (entregado en clase), secciones de cuentas, venta y uso.
+
+- Cuentas por tamaño: 71% con menos de 100 licencias; 24% entre 100 y 1.000; 5% con más de 1.000, que concentran el 58% de las licencias — brief, cuentas
+- El salto de Business Premium a Business Max (capacidades avanzadas de reuniones) cuesta USD 8 por usuario por mes — brief §3
+- Últimos 12 meses: 94% de las cuentas renovó; 2,4% subió de plan; 3,6% bajó de plan o no renovó — brief §3
+- Uso por módulo: 82% de los usuarios activos participa en al menos una reunión semanal; chat diario 64%; archivos 31%; llamadas 1:1 22% — brief §4
+- Usuario promedio del segmento corporativo: 11,4 h semanales en reuniones de Teams; 41% de las reuniones con más de 8 participantes; 23% superan la hora — brief §4
+- Funciones de reunión (% de reuniones en que se usan): compartir pantalla 67%, chat de reunión 44%, reacciones 38%, grabación 21%, salas para grupos pequeños 9%, notas 8%, Whiteboard 5% — brief §4
+- En el 29% de las reuniones de más de cinco participantes se comparte en el chat un enlace externo (Google Docs, Notion, Miro, Mural, FigJam, Jira, dashboards, presentaciones) — brief §4
+- 37% de las organizaciones tiene además Slack o Google Chat activo en al menos un equipo — brief §4
+- 46% de los tickets de soporte del módulo Archivos es "no encuentro el archivo" (los archivos viven en SharePoint) — brief §4
+- Comentarios negativos post-reunión: audio/video 34%; demasiadas reuniones o muy largas 26%; colaboración durante la reunión 19%; notificaciones y ruido 12%; otros 9% — brief §4
+- Cuentas que bajaron de plan o no renovaron citan, en orden: "pagamos por funciones que no usamos", "costo", "el equipo ya usa otras herramientas" (sin especificar) — brief §4
+
+## Creencias no verificadas
+
+Ordenadas por impacto × incertidumbre — la primera es la próxima a atacar. No hay apuesta definida: el trabajo es poner a prueba estas creencias.
+
+1. [product] [value] Los Team Leads que llevan reuniones de más de 5 personas a Miro, Notion o Jira lo hacen porque las herramientas nativas (Whiteboard, notas) no resuelven su trabajo, no por desconocimiento ni por imposición del equipo. *Falsa si la mayoría no sabe que existen, o usa la externa porque "ahí ya vive el trabajo".*
+2. [product] [viability] IT de cuentas de más de 1.000 licencias pagaría USD 8 por usuario por mes por pasar de Premium a Max solo si eso le permite dar de baja herramientas externas (consolidación de costos), no por funciones de reunión nuevas. *Falsa si IT valora Max por las funciones sin mirar qué reemplaza.*
+3. [product] [value] "Pagamos por funciones que no usamos" lo decide IT mirando métricas de uso, no lo que piden los empleados; por eso una función que los conductores no adoptan pone en riesgo la renovación aunque la valore la minoría que sí la usa. *Falsa si las bajas de plan las impulsan los managers de negocio y no IT.*
+4. [product] [value] La adopción de una función de reunión entre los participantes depende de que el conductor la use; los participantes no adoptan funciones por su cuenta. *Falsa si encontramos funciones que crecen de abajo hacia arriba, desde participantes que no convocan.*
+5. [product] [value] En el 37% de las organizaciones con Slack o Google Chat activo, los equipos lo eligieron porque Teams les resulta pesado para la conversación diaria, no por herencia de una herramienta previa o una adquisición. *Falsa si el Slack viene mayoritariamente de herencia o de clientes externos.*
+
+**Primera a atacar: la #1.**
