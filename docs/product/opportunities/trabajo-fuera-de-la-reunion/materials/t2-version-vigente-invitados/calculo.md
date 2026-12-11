@@ -1,0 +1,50 @@
+# T2 · Cómo se completa y se lee la planilla
+
+El umbral y la regla de decisión son los del diseño en [solution-tests.md](../../solution-tests.md); acá solo se dice cómo se calculan desde [planilla-de-captura.csv](planilla-de-captura.csv).
+
+## Filas
+
+Una fila por **participante-reunión**: cada participante sin acceso, en cada reunión a la que asistió. Quien no asistió a una reunión no tiene fila para esa reunión. La fila de ejemplo (`C1`, `C1-P1`) se reemplaza al empezar.
+
+| Columna | Quién la completa | Valores |
+|---|---|---|
+| `conductor_id`, `conductor_con_externos_si_no`, `herramienta`, `forma_enlace` | equipo, en el arranque | `C1`…`C5`; sí / no; nombre; enlace / export PDF / export imagen |
+| `reunion_n`, `fecha` | conductor | 1, 2, 3, 4; fecha |
+| `participante_id`, `tipo_participante` | equipo, en el arranque | `C1-P1`…; externo / interno sin licencia |
+| `procedencia` | equipo | `real` si es persona del segmento en su reunión de trabajo; `synthetic` si es un ensayo con colegas |
+| `abrio_durante_si_no_no_se` | conductor | sí / no / no sé |
+| `pidio_edicion_si_no` | conductor, y el equipo con la respuesta a la pregunta 2 | sí / no |
+| `dicto_o_mando_cambio_si_no` | conductor (incluye cambios que le llegaron después), y el equipo con la pregunta 2 | sí / no |
+| `trabajo_sobre_version_vieja_si_no` | conductor | sí / no |
+| `que_necesitaba_cambiar` | conductor y equipo | texto libre, con las palabras del participante |
+| `abrio_despues` | equipo, con la pregunta 1 | sí / no / sin respuesta |
+| `participante_necesito_cambiar`, `como_lo_hizo` | equipo, con la pregunta 2 | sí / no / sin respuesta; texto |
+| `cubierta_con_ver` | equipo, al cerrar | se calcula, ver abajo |
+
+## `cubierta_con_ver` (una por fila)
+
+`sí` si `pidio_edicion = no` **y** `dicto_o_mando_cambio = no`. En cualquier otro caso, `no`.
+
+Las dos columnas juntan lo que vio el conductor y lo que respondió el participante: si cualquiera de las dos fuentes dice «sí», la columna es «sí».
+
+## Señal y umbral (copiados del diseño, no se tocan)
+
+- **Base:** cantidad de filas `real`. Si es < 15 → `inconclusive`.
+- **Cobertura con ver** = filas con `cubierta_con_ver = sí` / total de filas.
+- **Apertura después** = participantes distintos con al menos una fila `abrio_despues = sí` / participantes distintos sin acceso.
+
+| Resultado | Decisión |
+|---|---|
+| Cobertura ≥ 70 % **y** apertura ≥ 50 % | continue |
+| Cobertura ≥ 70 % **y** apertura < 50 % | change: el problema es hacerlo llegar, no la vista |
+| Cobertura entre 40 % y 69 % | change: mirar si la necesidad de editar se concentra en un tipo de participante o de aporte |
+| Cobertura < 40 % | discard |
+
+Las filas `synthetic` no entran en el cálculo.
+
+## Lo que se reporta además
+
+- Cobertura y apertura por tipo de participante (externo / interno sin licencia), para la rama de change.
+- La lista de `que_necesitaba_cambiar`, agrupada por tipo de aporte.
+- Cuántas filas con `trabajo_sobre_version_vieja = sí`.
+- Cuántos participantes con `abrio_despues = sin respuesta`.

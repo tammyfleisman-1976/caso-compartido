@@ -1,0 +1,10 @@
+app,participante,tipo_participante,pestaña_que_aparece,pestaña_elementos_leidos_de_3,pestaña_legible_si_no,escenario_que_aparece,escenario_elementos_leidos_de_3,escenario_legible_si_no,que_pide_exacto,politica_o_permiso_necesario,la_politica_alcanzo_si_no,ve_sin_login_si_no,notas,captura,procedencia
+Miro,(a),interno sin licencia,,,,,,,,,,,,,real
+Miro,(b),invitado de otro tenant,,,,,,,,,,,,,real
+Miro,(c),anónimo sin cuenta Microsoft,,,,,,,,,,,,,real
+Jira Cloud,(a),interno sin licencia,,,,,,,,,,,,,real
+Jira Cloud,(b),invitado de otro tenant,,,,,,,,,,,,,real
+Jira Cloud,(c),anónimo sin cuenta Microsoft,,,,,,,,,,,,,real
+Mural,(a),interno sin licencia,,,,,,,,,,,,,real
+Mural,(b),invitado de otro tenant,,,,,,,,,,,,,real
+Mural,(c),anónimo sin cuenta Microsoft,,,,,,,,,,,,,real

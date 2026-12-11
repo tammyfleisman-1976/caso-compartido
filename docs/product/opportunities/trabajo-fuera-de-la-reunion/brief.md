@@ -7,7 +7,7 @@ personas: valeria-sosa, martin-ibarra, gustavo-ferreyra, lucia-benitez
 
 # Oportunidad: el trabajo de la reunión vive fuera de la reunión
 
-Quienes conducen reuniones de más de 5 personas en cuentas de más de 100 licencias sacan el trabajo de la reunión a herramientas externas (Miro, Notion, Jira, FigJam…). Eso cuesta minutos al inicio, deja participantes afuera o tarde al tema y, del lado de la cuenta, alimenta el "el equipo ya usa otras herramientas" que aparece entre los motivos de baja. Por qué ahora: es el motivo de baja que más directamente toca a reuniones (82% de los usuarios activos está en al menos una reunión semanal), y la creencia #1 del registro, la primera a atacar, apunta justo a esta conducta.
+Quienes conducen reuniones de más de 5 personas en cuentas de más de 100 licencias sacan el trabajo de la reunión a herramientas externas (Miro, Notion, Jira, FigJam…). Eso obliga a copiar a mano el trabajo antes y después de la reunión, deja afuera a quienes no tienen acceso (sobre todo externos), que después trabajan sobre una versión vieja, y, del lado de la cuenta, alimenta el "el equipo ya usa otras herramientas" que aparece entre los motivos de baja. Por qué ahora: es el motivo de baja que más directamente toca a reuniones (82% de los usuarios activos está en al menos una reunión semanal), y la creencia #1 del registro, la primera a atacar, apunta justo a esta conducta.
 
 ## Segmento y personas
 
@@ -26,7 +26,7 @@ Quienes conducen reuniones de más de 5 personas en cuentas de más de 100 licen
 | Whiteboard se usa en el 5% de las reuniones y notas en el 8%: las nativas existen y casi no se usan                                           | unverified  | brief del caso AFPM §4       |
 | 41% de las reuniones tiene más de 8 participantes; 11,4 h semanales en reuniones (segmento corporativo)                                       | unverified  | brief del caso AFPM §4       |
 | "El equipo ya usa otras herramientas" entre los motivos de baja de plan o no renovación (sin especificar cuáles)                              | unverified  | brief del caso AFPM §4       |
-| Quien conduce pierde 3–5 min al inicio esperando que todos entren al enlace correcto                                                          | synthetic   | personas/valeria-sosa.md     |
+| Quien conduce casi no pierde tiempo llevando a su equipo al enlace; el costo está en copiar a mano antes y después (40 min–2 h por reunión) y en quien queda afuera cuando hay externos | synthetic   | personas/valeria-sosa.md; evidence/insights/2026-12-09-2035-trabajo-fuera-de-la-reunion-entrevistas.md |
 | Quien participa no tiene cuenta en la herramienta externa, pide permisos y llega tarde al tema                                                | synthetic   | personas/martin-ibarra.md    |
 | IT descubre Miro y Notion en la tarjeta corporativa y quiere consolidarlos                                                                    | synthetic   | personas/gustavo-ferreyra.md |
 | Contraseñal: "pagamos por funciones que no usamos" es el primer motivo de baja; sumar funciones que no se adoptan puede empeorar la retención | unverified  | brief del caso AFPM §4       |
@@ -60,4 +60,4 @@ Referencias al registro en `docs/product/overview.md`:
 
 ## Ideas candidatas (no evaluadas)
 
-- Herramientas colaborativas integradas en la reunión (la formulación original de la oportunidad).
+- Herramientas colaborativas integradas en la reunión (la formulación original de la oportunidad). → `discarded` en [solutions.md](solutions.md) (A1, 2026-12-09)
