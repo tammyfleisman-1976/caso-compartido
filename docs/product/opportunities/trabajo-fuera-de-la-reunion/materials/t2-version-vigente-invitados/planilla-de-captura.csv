@@ -1,2 +1,2 @@
-conductor_id,conductor_con_externos_si_no,herramienta,forma_enlace,reunion_n,fecha,participante_id,tipo_participante,procedencia,abrio_durante_si_no_no_se,pidio_edicion_si_no,dicto_o_mando_cambio_si_no,trabajo_sobre_version_vieja_si_no,que_necesitaba_cambiar,abrio_despues,participante_necesito_cambiar,como_lo_hizo,cubierta_con_ver,notas
-C1,,,,1,,C1-P1,externo,real,,,,,,,,,,
+conductor_id,conductor_con_externos_si_no,herramienta,forma_enlace,reunion_n,fecha,participante_id,tipo_participante,procedencia,abrio_durante_si_no_no_se,pidio_edicion_si_no,dicto_o_mando_cambio_si_no,trabajo_sobre_version_vieja_si_no,que_necesitaba_cambiar,tipo_aporte,abrio_despues,participante_necesito_cambiar,como_lo_hizo,cubierta_con_ver,notas
+C1,,,,1,,C1-P1,externo,real,,,,,,,,,,,

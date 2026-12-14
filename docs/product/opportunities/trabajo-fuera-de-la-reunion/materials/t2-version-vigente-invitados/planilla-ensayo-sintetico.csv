@@ -1,0 +1,28 @@
+conductor_id,conductor_con_externos_si_no,herramienta,forma_enlace,reunion_n,fecha,participante_id,tipo_participante,procedencia,abrio_durante_si_no_no_se,pidio_edicion_si_no,dicto_o_mando_cambio_si_no,trabajo_sobre_version_vieja_si_no,que_necesitaba_cambiar,abrio_despues,participante_necesito_cambiar,como_lo_hizo,cubierta_con_ver,notas
+C1,sí,Miro,enlace,1,2027-02-02,C1-P1,externo,synthetic,sí,no,no,no,,sí,no,,sí,consultora del cliente
+C1,sí,Miro,enlace,2,2027-02-04,C1-P1,externo,synthetic,sí,no,sí,no,«sumar dos prioridades del cliente al tablero»,sí,sí,se las dictó al conductor en la reunión,no,
+C1,sí,Miro,enlace,3,2027-02-09,C1-P1,externo,synthetic,sí,no,no,no,,no,no,,sí,
+C1,sí,Miro,enlace,4,2027-02-11,C1-P1,externo,synthetic,no sé,no,no,no,,sí,no,,sí,
+C1,sí,Miro,enlace,1,2027-02-02,C1-P2,externo,synthetic,sí,no,no,no,,no,no,,sí,
+C1,sí,Miro,enlace,3,2027-02-09,C1-P2,externo,synthetic,no,no,no,sí,,no,no,,sí,trabajó sobre una captura de pantalla de la reunión 1; faltó a la reunión 2
+C1,sí,Miro,enlace,4,2027-02-11,C1-P2,externo,synthetic,sí,no,no,no,,sin respuesta,sin respuesta,,sí,
+C2,sí,Jira Cloud,export PDF,1,2027-02-01,C2-P1,externo,synthetic,sí,sí,sí,no,«cambiar la estimación de dos tickets»,sí,sí,pidió acceso y como no se lo dieron mandó las estimaciones por chat,no,proveedor de desarrollo; Jira no permite enlace de solo lectura a externos
+C2,sí,Jira Cloud,export PDF,2,2027-02-08,C2-P1,externo,synthetic,sí,no,sí,sí,«mover tres tickets a En revisión»,sí,sí,mandó un mail con los cambios de estado,no,el mail citaba el PDF de la semana anterior
+C2,sí,Jira Cloud,export PDF,1,2027-02-01,C2-P2,externo,synthetic,sí,no,no,no,,sí,no,,sí,
+C2,sí,Jira Cloud,export PDF,2,2027-02-08,C2-P2,externo,synthetic,sí,no,sí,no,«estimaciones de los tickets nuevos»,sí,sí,se las dictó al conductor,no,
+C2,sí,Jira Cloud,export PDF,1,2027-02-01,C2-P3,externo,synthetic,no,no,no,no,,no,no,,sí,
+C2,sí,Jira Cloud,export PDF,2,2027-02-08,C2-P3,externo,synthetic,sí,sí,no,no,«asignarse un ticket»,no,sí,lo pidió en la reunión; el conductor lo asignó después,no,el conductor anotó el pedido como edición
+C3,sí,Figma,enlace,1,2027-02-03,C3-P1,externo,synthetic,sí,no,sí,no,«tres correcciones de textos en la pantalla de inicio»,sí,sí,las mandó por mail a la diseñadora,no,agencia de marketing; con un comentario en el archivo le alcanzaba
+C3,sí,Figma,enlace,2,2027-02-10,C3-P1,externo,synthetic,sí,no,no,no,,sí,no,,sí,
+C3,sí,Figma,enlace,1,2027-02-03,C3-P2,interno sin licencia,synthetic,sí,no,no,no,,sí,no,,sí,área legal
+C3,sí,Figma,enlace,2,2027-02-10,C3-P2,interno sin licencia,synthetic,no,no,no,no,,sí,no,,sí,
+C4,no,Mural,export imagen,1,2027-02-01,C4-P1,interno sin licencia,synthetic,sí,no,no,no,,sí,no,,sí,finanzas
+C4,no,Mural,export imagen,2,2027-02-05,C4-P1,interno sin licencia,synthetic,sí,no,no,no,,no,no,,sí,
+C4,no,Mural,export imagen,3,2027-02-08,C4-P1,interno sin licencia,synthetic,no,no,no,no,,sí,no,,sí,
+C4,no,Mural,export imagen,1,2027-02-01,C4-P2,interno sin licencia,synthetic,no,no,no,no,,no,no,,sí,ventas
+C4,no,Mural,export imagen,2,2027-02-05,C4-P2,interno sin licencia,synthetic,sí,sí,no,no,«mover dos tarjetas de clientes a En riesgo»,no,sí,lo pidió en la reunión; lo hizo el conductor,no,
+C4,no,Mural,export imagen,3,2027-02-08,C4-P2,interno sin licencia,synthetic,sí,no,no,no,,no,no,,sí,
+C5,sí,Miro,enlace,1,2027-02-02,C5-P1,externo,synthetic,sí,no,no,no,,sin respuesta,sin respuesta,,sí,socio de implementación
+C5,sí,Miro,enlace,2,2027-02-09,C5-P1,externo,synthetic,sí,no,sí,no,«corregir una fecha del plan de lanzamiento»,sin respuesta,sin respuesta,,no,el conductor anotó que le dictó la fecha
+C5,sí,Miro,enlace,1,2027-02-02,C5-P2,interno sin licencia,synthetic,sí,no,no,no,,sí,no,,sí,compras
+C5,sí,Miro,enlace,2,2027-02-09,C5-P2,interno sin licencia,synthetic,no sé,no,no,no,,no,no,,sí,

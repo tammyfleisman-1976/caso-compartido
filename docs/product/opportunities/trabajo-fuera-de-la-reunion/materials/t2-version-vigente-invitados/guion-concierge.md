@@ -1,6 +1,6 @@
 # T2 · Guion del concierge
 
-Test: [T2 en solution-tests.md](../../solution-tests.md#t2-version-vigente-invitados-concierge-con-enlace-de-solo-lectura). El equipo hace a mano lo que haría la funcionalidad: tener lista, antes y después de cada reunión, una versión vigente de solo lectura para quien no tiene acceso. Duración: 2 semanas por conductor (de 2 a 4 reuniones).
+Test: [T2 en solution-tests.md](../../solution-tests.md#t2-version-vigente-invitados-concierge-con-enlace-de-solo-lectura). El equipo hace a mano lo que haría la funcionalidad: tener lista, antes y después de cada reunión, una versión vigente de solo lectura para quien no tiene acceso. Duración: 2 semanas por conductor (de 2 a 4 reuniones). Si al cerrar hay menos de 10 participante-reunión de externos, los conductores con externos siguen una semana más.
 
 Piezas: [mensaje-reclutamiento.md](mensaje-reclutamiento.md) · [instrucciones-enlace.md](instrucciones-enlace.md) · [mensaje-modelo.md](mensaje-modelo.md) · [preguntas-participante.md](preguntas-participante.md) · [planilla-de-captura.csv](planilla-de-captura.csv) · [calculo.md](calculo.md)
 

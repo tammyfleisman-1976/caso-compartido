@@ -11,7 +11,7 @@ Antes de las filas, anotar: quién ejecutó, fecha, tenant de prueba, tenant ext
 `sí` cuando, en **pestaña o en escenario**, se cumplen las dos cosas:
 
 1. aparece el contenido sin iniciar sesión en la herramienta, y
-2. el participante lee los **3 de 3** elementos de control.
+2. el participante lee los **3 de 3** elementos de control. Vale el zoom de la propia app (la vista de Miro, Jira o Mural); el zoom del sistema o de pantalla no vale. Si hizo falta zoom, `legible = no` y se anota en `notas`: no cambia `ve_sin_login`, pero se reporta aparte.
 
 Si hizo falta una política o un permiso para llegar ahí, sigue siendo `sí`, y la política queda anotada: el diseño pide registrarla, no la descuenta. En cualquier otro caso, `no`.
 

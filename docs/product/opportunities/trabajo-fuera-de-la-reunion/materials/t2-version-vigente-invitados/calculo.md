@@ -17,6 +17,7 @@ Una fila por **participante-reunión**: cada participante sin acceso, en cada re
 | `dicto_o_mando_cambio_si_no` | conductor (incluye cambios que le llegaron después), y el equipo con la pregunta 2 | sí / no |
 | `trabajo_sobre_version_vieja_si_no` | conductor | sí / no |
 | `que_necesitaba_cambiar` | conductor y equipo | texto libre, con las palabras del participante |
+| `tipo_aporte` | equipo, al cerrar | corrección / dato o estado / comentario; vacío si no hubo cambio |
 | `abrio_despues` | equipo, con la pregunta 1 | sí / no / sin respuesta |
 | `participante_necesito_cambiar`, `como_lo_hizo` | equipo, con la pregunta 2 | sí / no / sin respuesta; texto |
 | `cubierta_con_ver` | equipo, al cerrar | se calcula, ver abajo |
@@ -27,16 +28,20 @@ Una fila por **participante-reunión**: cada participante sin acceso, en cada re
 
 Las dos columnas juntan lo que vio el conductor y lo que respondió el participante: si cualquiera de las dos fuentes dice «sí», la columna es «sí».
 
+**Qué cuenta como cambio:** cualquier cosa que el participante quiso dejar en el artefacto (una corrección, un dato, un estado o un comentario anclado a un elemento), la haya dictado, mandado por mail o por chat. Una pregunta u opinión que no pide tocar el artefacto no cuenta.
+
 ## Señal y umbral (copiados del diseño, no se tocan)
 
-- **Base:** cantidad de filas `real`. Si es < 15 → `inconclusive`.
+- **Base:** cantidad de filas `real`. Si es < 15 → `inconclusive`. Filas de externos: mínimo 10; si al cerrar las 2 semanas hay menos, se extiende una semana con los conductores que tienen externos; si aun así no llega → `inconclusive`.
 - **Cobertura con ver** = filas con `cubierta_con_ver = sí` / total de filas.
+- **Cobertura de externos** = filas de externos con `cubierta_con_ver = sí` / filas de externos.
 - **Apertura después** = participantes distintos con al menos una fila `abrio_despues = sí` / participantes distintos sin acceso.
 
 | Resultado | Decisión |
 |---|---|
-| Cobertura ≥ 70 % **y** apertura ≥ 50 % | continue |
-| Cobertura ≥ 70 % **y** apertura < 50 % | change: el problema es hacerlo llegar, no la vista |
+| Cobertura ≥ 70 %, cobertura de externos ≥ 70 % **y** apertura ≥ 50 % | continue |
+| Cobertura ≥ 70 % **y** cobertura de externos < 70 % | change: A4 se acota a internos sin licencia, o una versión para externos según `tipo_aporte` (con comentarios si la mayoría son comentarios), con test propio |
+| Cobertura ≥ 70 %, externos ≥ 70 % **y** apertura < 50 % | change: el problema es hacerlo llegar, no la vista |
 | Cobertura entre 40 % y 69 % | change: mirar si la necesidad de editar se concentra en un tipo de participante o de aporte |
 | Cobertura < 40 % | discard |
 
@@ -45,6 +50,6 @@ Las filas `synthetic` no entran en el cálculo.
 ## Lo que se reporta además
 
 - Cobertura y apertura por tipo de participante (externo / interno sin licencia), para la rama de change.
-- La lista de `que_necesitaba_cambiar`, agrupada por tipo de aporte.
+- La lista de `que_necesitaba_cambiar`, con el conteo por `tipo_aporte` y por tipo de participante.
 - Cuántas filas con `trabajo_sobre_version_vieja = sí`.
 - Cuántos participantes con `abrio_despues = sin respuesta`.

@@ -8,7 +8,7 @@ Lo manda Customer Success a conductores de sus cuentas. No se recluta del pool d
 >
 > Estamos probando una forma sencilla de que quienes no tienen acceso a {Miro / Jira / Figma / la herramienta que usen} puedan ver la versión vigente de lo que se trabaja en una reunión, durante y después.
 >
-> Buscamos 5 personas que conduzcan una reunión recurrente y quieran probarlo durante 2 semanas. Lo que implica:
+> Buscamos 5 personas que conduzcan una reunión recurrente y quieran probarlo durante 2 semanas (a quienes tienen participantes de otra organización les podemos pedir una semana más). Lo que implica:
 >
 > - una llamada de 30 minutos para arrancar;
 > - pegar un enlace en el chat al inicio y al cierre de cada reunión (nosotros lo preparamos);
