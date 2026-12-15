@@ -31,7 +31,8 @@ Una app por vez. La cuenta organizadora abre la reunión y conecta las tres cuen
 **Si hay una política que destraba**
 
 7. Si un participante quedó bloqueado y existe una política de IT o un permiso del artefacto que podría destrabarlo (por ejemplo, permitir apps de terceros a invitados, acceso anónimo a apps, compartir «cualquiera con el enlace»), habilitarla, repetir solo ese caso y anotar en *política necesaria* cuál fue y si alcanzó. Una política habilitada se deja habilitada para el resto de la corrida y se anota.
-8. Tope: 10 minutos por combinación. Si no hay resultado claro en 10 minutos, se anota «sin resultado» y lo que se probó.
+8. Tope: 10 minutos por combinación, contados desde que el participante entra a la reunión. No cuenta el tiempo de espera para habilitar una política o un permiso, que se anota aparte. Si en 10 minutos no leyó los 3 elementos, `ve_sin_login = no` y se anota lo que se probó. «Sin resultado» queda solo para cuando la combinación no se pudo correr (falla de la cuenta, del tenant o de la conexión) y se repite.
+9. En escenario, quien presenta puede navegar el artefacto como lo haría en una reunión: desplazar la vista, ir a un marco o área. No vale que comparta pantalla, cambie permisos ni le dicte al participante. Si hizo falta mover la vista, se anota en `notas`.
 
 ## 2. Cierre (≤ 15 min)
 

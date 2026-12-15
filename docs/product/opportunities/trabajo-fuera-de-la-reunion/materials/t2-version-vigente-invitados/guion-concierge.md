@@ -19,7 +19,7 @@ Piezas: [mensaje-reclutamiento.md](mensaje-reclutamiento.md) · [instrucciones-e
    - nadie sin acceso recibe permiso de edición mientras dura;
    - si un participante sin acceso necesita cambiar algo, se hace como siempre (lo dicta, lo manda por correo, lo pide), y el conductor lo anota;
    - el conductor completa la planilla el mismo día de la reunión.
-5. Pasarle el [mensaje-modelo.md](mensaje-modelo.md) y mostrarle la planilla.
+5. Pasarle el [mensaje-modelo.md](mensaje-modelo.md) y mostrarle la planilla. Pedirle que lo use **tal cual**: que no presente el enlace como parte de un estudio, no pida opiniones ni recuerde a nadie que lo abra. Explicarle por qué: si lo presenta distinto, cambia lo que se mide.
 
 ## 1. Antes de cada reunión (equipo, ≤ 30 min, hasta 2 h antes)
 
@@ -33,7 +33,7 @@ Lo que ve el participante: nada nuevo todavía.
 ## 2. Durante la reunión (conductor)
 
 1. Al inicio, manda el enlace en el chat de la reunión con el mensaje modelo de apertura.
-2. Conduce como siempre. No muestra ni explica nada extra.
+2. Conduce como siempre. No muestra ni explica nada extra, ni insiste para que abran el enlace.
 3. Anota mentalmente o en papel: quién dijo que lo estaba mirando, quién pidió editar, quién dictó un cambio para que otro lo escribiera, quién habló de una versión vieja.
 4. Al cerrar, manda de nuevo el enlace con el mensaje modelo de cierre.
 
@@ -52,7 +52,7 @@ Lo que ve el participante: el enlace en el chat, dos veces. Al abrirlo, la versi
 
 ## 5. Cierre del test (equipo)
 
-1. Revisar que haya una fila por participante-reunión y que estén completas.
+1. Revisar que haya una fila por participante-reunión y que estén completas. Anotar todo desvío del guion por conductor (otro mensaje, explicaciones, pedidos de opinión, recordatorios), para el cálculo con y sin ese conductor.
 2. Calcular con [calculo.md](calculo.md).
 3. Agradecerle al conductor y a los participantes. Avisarles que el enlace deja de actualizarse; quitar el export de la URL fija si así se acordó.
 

@@ -1,6 +1,6 @@
 # T2 · Mensajes modelo para el conductor
 
-Se pegan en el chat de la reunión. El conductor puede ajustar el tono; no agrega explicaciones sobre el test ni pide opiniones.
+Se pegan en el chat de la reunión. El conductor puede ajustar el tono; no agrega explicaciones sobre el test, no lo presenta como un estudio, no pide opiniones ni recuerda que lo abran. Si lo hace, el equipo lo anota como desvío.
 
 ## Al inicio de la reunión
 

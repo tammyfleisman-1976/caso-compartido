@@ -24,7 +24,7 @@ Una fila por **participante-reunión**: cada participante sin acceso, en cada re
 
 ## `cubierta_con_ver` (una por fila)
 
-`sí` si `pidio_edicion = no` **y** `dicto_o_mando_cambio = no`. En cualquier otro caso, `no`.
+`sí` si `pidio_edicion = no`, `dicto_o_mando_cambio = no` **y** `participante_necesito_cambiar` no es `sí`. En cualquier otro caso, `no`. Una necesidad de cambio que el participante no pidió ni mandó (por ejemplo, «tenía comentarios pero no sabía dónde dejarlos») también cuenta como no cubierta: ver no le alcanzó.
 
 Las dos columnas juntan lo que vio el conductor y lo que respondió el participante: si cualquiera de las dos fuentes dice «sí», la columna es «sí».
 
@@ -46,6 +46,8 @@ Las dos columnas juntan lo que vio el conductor y lo que respondió el participa
 | Cobertura < 40 % | discard |
 
 Las filas `synthetic` no entran en el cálculo.
+
+**Desvíos del conductor:** si un conductor se apartó del guion (por ejemplo, presentó el enlace como parte de un estudio o pidió opiniones), sus filas se marcan en `notas` y las tres señales se calculan con y sin ese conductor. Si la decisión cambia al sacarlo, el test es `inconclusive`.
 
 ## Lo que se reporta además
 
